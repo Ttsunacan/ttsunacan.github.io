@@ -1,0 +1,10 @@
+.scene{position:absolute;inset:0;overflow:hidden;background:#EEEDF3;isolation:isolate}
+.scene>div{position:absolute;left:0}
+.scene .sky,.scene .stars,.scene .tint{top:0;right:0;bottom:0}
+.scene .tint{mix-blend-mode:multiply}
+.scene .l{will-change:transform;transform-origin:0 0}.scene .l svg{display:block;overflow:visible}
+.scene .phone{top:0;aspect-ratio:1320/2868;border-radius:calc(var(--pw)*.158);background:#23263A;padding:calc(var(--pw)*.019);box-shadow:0 calc(var(--pw)*.05) calc(var(--pw)*.13) #23263a38;will-change:transform}
+.scene .phone img{position:absolute;left:calc(var(--pw)*.019);top:calc(var(--pw)*.019);width:calc(100% - var(--pw)*.038);height:calc(100% - var(--pw)*.038);border-radius:calc(var(--pw)*.139);display:block}
+.scene .sign{background:#2F64C0;color:#fff;border:calc(var(--s)*.09) solid #fff;border-radius:calc(var(--s)*.2);padding:calc(var(--s)*.4) calc(var(--s)*.26);font:700 var(--s)/1.12 "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;box-shadow:0 .2em .5em #23263a26}
+.scene .sign span{display:block;text-align:center}
+.scene .train svg{display:block}
